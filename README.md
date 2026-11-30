@@ -1,2 +1,2 @@
 # CTF-writeup
-解くことのできたCTFのwriteupを書いてここに置こうと思います。
+書きたいと思ったCTFのwriteupを書いてここに置こうと思います。
