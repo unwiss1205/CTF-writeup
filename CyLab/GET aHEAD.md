@@ -5,9 +5,13 @@ http://xxx...
 
 ## solve
 色選択ができるWebが開くので選択してみるとURLが
+```
 http://xxx... /index.php?
+```
 となります。index.phpを直接引いてきているのでflag.txt引けるのでは？と思い
+```
 http://xxx... /flag.txt
+```
 とするとflagが取れました。
 
 ## true solve
